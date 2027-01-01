@@ -67,8 +67,6 @@ function showStory(story) {
   mark(byId('stories'),stories.indexOf(story)); text('episode',story.number + (story.id === 'factory' ? ' · 6 seconds' : ' · 16 seconds')); text('story-title',story.title); text('synopsis',story.description);
   const image = asset + 'scenes/' + story.id + '.jpg?v=full-art';
   byId('story-link').href = image;
-  byId('scene-art').alt = story.title + ' · ' + story.description;
-  byId('scene-art').src = image;
   const video=byId('film'); video.pause(); video.poster=image;
   video.src='../../animation/previews/'+story.id+'.mp4?v=full-episodes'; video.setAttribute('aria-label',story.title);
   video.defaultPlaybackRate=Number(byId('speed').value); video.playbackRate=video.defaultPlaybackRate;

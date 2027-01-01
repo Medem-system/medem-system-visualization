@@ -5,7 +5,7 @@ dialog{max-height:88vh;overflow:auto;width:min(510px,94vw)}dialog img{height:aut
 
 .method-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;padding:0;list-style-position:inside}.method-list li{border-left:2px solid #af9966;padding:8px 12px;color:#edce9d}.method-list small{color:#d5e0d8}
 
-.team-sheet,.story-art{margin:1rem 0 1.5rem}
+.team-sheet{margin:1rem 0 1.5rem}
 .art-link{display:block;position:relative;text-decoration:none}
 .art-link img{display:block;width:100%;height:auto}
 .art-link span{display:inline-block;margin:.4rem 0;color:#edce9d;text-decoration:underline;text-underline-offset:.2em;font-size:.88rem}
