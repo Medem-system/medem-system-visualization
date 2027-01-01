@@ -35,7 +35,7 @@ The private source-to-alias join used the dated atlas number and primary cast de
 
 The edition uses a fresh Git history. The delivery manifest outside the tree identifies its commit, tree, ZIP comment, bundle and checksums. Original studio files and the accepted review remain in private storage. The public-file audit covers text, links, media metadata and the accumulated picture review. [Picture review](media-review.md) · [Publication status](../MEDIA_RIGHTS.md).
 
-Local Chrome checks include mobile-width views. Physical iPhone playback and anonymous access to the eventual Pages deployment require a later test. No public deployment or independent usability study has been performed.
+Local Chrome checks include mobile-width views. Physical iPhone playback and independent usability testing remain outside the scope of these local results.
 
 ## Reproduce
 

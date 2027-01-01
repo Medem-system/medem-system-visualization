@@ -6,4 +6,4 @@ Jelena Fjodorova is the project owner and author of the visualization methodolog
 
 **Written work.** The bilingual case study, documentation and recruiter material are portfolio publications attributed to Jelena Fjodorova. No general republication licence is granted here.
 
-**Artwork, film and sound.** Gallery viewing and local owner review are the intended uses of this package. No standalone licence for reuse, stock distribution or derivative assets is granted. [Media evidence and release decision](MEDIA_RIGHTS.md).
+**Artwork, film and sound.** Public portfolio viewing and local evaluation are the intended uses of this package. No standalone licence for reuse, stock distribution or derivative assets is granted. [Media evidence and release decision](MEDIA_RIGHTS.md).

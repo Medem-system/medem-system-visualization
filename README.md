@@ -8,7 +8,7 @@ Who observes an event, who can stop a request, and who executes it? Jelena Fjodo
 
 [Professional Case Study](articles/human-centered-system-visualization/README.md) · [Meet the 50 Characters](characters/README.md) · [The Robot Chronicles](animation/README.md) · [Architecture Methodology](docs/methodology.md) · [Competencies & Evidence](docs/professional-capabilities.md)
 
-The Pages address is prepared for the approved release. During local review, open the extracted root HTML file.
+For offline use, download the repository, extract it and open the root HTML file.
 
 **1 January 2027 snapshot:** 50 component passports, 98 directed relationships, 21 registered services, seven visual departments. Three passports describe external systems. Grouping by sending and receiving department yields 28 occupied cells in the matrix.
 
