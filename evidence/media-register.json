@@ -878,6 +878,90 @@
       "tools": "Local Chrome screenshot"
     },
     {
+      "file": "assets/departments/copies.jpg",
+      "sha256": "bd973421b6a112e01664151400ef009895f1526c4b0fbaeb531c8f0848eebd5a",
+      "inputs": [
+        "department-sheet-copies"
+      ],
+      "third_party": "The owner confirms permission to publish the visual references used.",
+      "status": "Authorized by the owner for public portfolio display.",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
+    },
+    {
+      "file": "assets/departments/decisions.jpg",
+      "sha256": "2663e6b52147fc90c7c1db159b4363a3084b8fb287a914b0284dcdb45f07d480",
+      "inputs": [
+        "department-sheet-decisions"
+      ],
+      "third_party": "The owner confirms permission to publish the visual references used.",
+      "status": "Authorized by the owner for public portfolio display.",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
+    },
+    {
+      "file": "assets/departments/intake.jpg",
+      "sha256": "f0731aa14aa6cb797a86f2fd23c0f26510f50e41ba7f1024e269ba6e0748668c",
+      "inputs": [
+        "department-sheet-intake"
+      ],
+      "third_party": "The owner confirms permission to publish the visual references used.",
+      "status": "Authorized by the owner for public portfolio display.",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
+    },
+    {
+      "file": "assets/departments/interfaces.jpg",
+      "sha256": "dcebdd294d967d5d8f0ea9931da54fd32b3585ba889277f1345e25b12bead7c0",
+      "inputs": [
+        "department-sheet-interfaces"
+      ],
+      "third_party": "The owner confirms permission to publish the visual references used.",
+      "status": "Authorized by the owner for public portfolio display.",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
+    },
+    {
+      "file": "assets/departments/observation.jpg",
+      "sha256": "4d6c784e6f6b0dff1a8d9982ab248e5194f434a62c8d7ea9c1a31e1c11bb0eca",
+      "inputs": [
+        "department-sheet-observation"
+      ],
+      "third_party": "The owner confirms permission to publish the visual references used.",
+      "status": "Authorized by the owner for public portfolio display.",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
+    },
+    {
+      "file": "assets/departments/operations.jpg",
+      "sha256": "8c410e813c4397788009bc2f401c57264d9e182cba9e44acaf61e5306bb39055",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "The owner confirms permission to publish the visual references used.",
+      "status": "Authorized by the owner for public portfolio display.",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
+    },
+    {
+      "file": "assets/departments/records.jpg",
+      "sha256": "63a3e3d7796e7d010ec1460bb378e1a547f33bfc347242c4e07050b522b1b8f6",
+      "inputs": [
+        "department-sheet-records"
+      ],
+      "third_party": "The owner confirms permission to publish the visual references used.",
+      "status": "Authorized by the owner for public portfolio display.",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
+    },
+    {
       "file": "assets/dependency-matrix.jpg",
       "sha256": "adcdc1804519abcb7ff3d87c8775819885d56727fe533004272a59ecfa606866",
       "inputs": [
@@ -891,111 +975,111 @@
     },
     {
       "file": "assets/scenes/cafeteria.jpg",
-      "sha256": "b68d365ac020e83e6df4cae46e18b11ab108874d15f9bf552772221f12fa4ec7",
+      "sha256": "fd5857a5df495dc17096adfd1336e79fd8326d1c40fa96b938474eb74e0c8778",
       "inputs": [
         "storyboard-page-08"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
-      "tools": "PDFium and Pillow"
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
     },
     {
       "file": "assets/scenes/codex-audit.jpg",
-      "sha256": "96aae698c9e26f680ad03efb20072b7712ada807f4d3b7123d3377e4823d08f3",
+      "sha256": "e99f456f463d516f9484110d9792715bbbcdaeb1fedbbef2d04326ebd371b961",
       "inputs": [
         "storyboard-page-05"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
-      "tools": "PDFium and Pillow"
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
     },
     {
       "file": "assets/scenes/december-review.jpg",
-      "sha256": "b4a4c1687f23c624e164059192d550ac1a15aa8af4a7856dd89c90a0054821de",
+      "sha256": "b4361fe88144545f3e25c392b69c0ecf60b98cf43195c8cd04246ea0c4d01fdd",
       "inputs": [
         "storyboard-page-03"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
-      "tools": "PDFium and Pillow"
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
     },
     {
       "file": "assets/scenes/factory.jpg",
-      "sha256": "dbf455ea84c7a4209acf2036c6bc999e0ed950a5abc96f53f7de8d3cadaea410",
+      "sha256": "cf7777438b3396914a136494869974b7a53f924e4a7d5f8cf28900d7c7c35b82",
       "inputs": [
         "factory-art"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
-      "tools": "PDFium and Pillow"
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
     },
     {
       "file": "assets/scenes/new-year-party.jpg",
-      "sha256": "a9e123bca1e7b64c40ff6ca0a62c1623275e5f5b15cc984f9741a326ab806d7f",
+      "sha256": "cf3badea03d52c8f42275d3fba6ed30057ccdb609b330667240618016491691b",
       "inputs": [
         "storyboard-page-06"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
-      "tools": "PDFium and Pillow"
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
     },
     {
       "file": "assets/scenes/night-shift.jpg",
-      "sha256": "6ba2416cdee64f55c3a4d6d3f9f3c337de95601f9a1cce63e5a789836c6c0e4e",
+      "sha256": "232919253a1da35ce9b64e2115397764ad0b3a8fc5b33e858c39b596c203a18e",
       "inputs": [
         "storyboard-page-01"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
-      "tools": "PDFium and Pillow"
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
     },
     {
       "file": "assets/scenes/release-day.jpg",
-      "sha256": "2ff9ce8e370981a99024f6bdd7d00b95fd37cbe9b5078a0c44fa21b4515c5d9c",
+      "sha256": "74986122af12ac0bef7596659cde341cb47c777aa45d8e0303f7644197b63430",
       "inputs": [
         "storyboard-page-07"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
-      "tools": "PDFium and Pillow"
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
     },
     {
       "file": "assets/scenes/research-lab.jpg",
-      "sha256": "e1f7241242b22f8eed62a493ee3fcbb9589a8b583a9e2aafdb0112386199b2f5",
+      "sha256": "a5b449fc4b934f612c3f090837d124ff5c1c8a9f551026281f70b8a5b80ff854",
       "inputs": [
         "storyboard-page-04"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
-      "tools": "PDFium and Pillow"
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
     },
     {
       "file": "assets/scenes/riskguard-office.jpg",
-      "sha256": "c508f5dcfd771fb5b0a03bbb0a623c68422336fcb759d642f25d0d9363675ef5",
+      "sha256": "d2ef53b0bb9d1879f479c7abb52a5c2e107765e1529fa42ea888efaf826b25d6",
       "inputs": [
         "storyboard-page-02"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
-      "tools": "PDFium and Pillow"
+      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
+      "tools": "Pillow"
     },
     {
       "file": "presentation/visualization-brief.pdf",

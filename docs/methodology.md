@@ -10,7 +10,7 @@
 
 ## Building the portfolio edition
 
-Read-only extraction supplied the counts and the seven group memberships. A build-time aggregation translated each endpoint into its primary department and retained the set of occupied pairs. The offline browser reads the curated catalogue directly. Public portraits are re-encoded copies. Episode thumbnails are crops of the supplied storyboard PDF. The prologue has its own still. FFmpeg cropped the studio footage, trimmed each excerpt and discarded source metadata and chapters.
+Read-only extraction supplied the counts and the seven group memberships. A build-time aggregation translated each endpoint into its primary department and retained the set of occupied pairs. The offline browser reads the curated catalogue directly. Public portraits are re-encoded copies. The still gallery uses the complete composition of each supplied storyboard page. The team sheets carry the catalogue’s public aliases. The prologue has its own still. FFmpeg cropped the studio footage, trimmed each excerpt and discarded source metadata and chapters.
 
 The ability to see a relationship, recognize a character and inspect the relevant written definition shaped the layout. No telemetry, runtime addresses or trading controls are needed for those tasks.
 

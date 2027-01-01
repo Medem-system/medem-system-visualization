@@ -21,6 +21,10 @@ function selectTeam(team) {
   mark(byId('teams'), departments.indexOf(team));
   text('team-title',team.name);
   text('team-about',team.about);
+  const sheet = asset + 'departments/' + team.id + '.jpg';
+  byId('sheet-link').href = sheet;
+  byId('sheet-art').alt = team.name + ' · the full team illustration with all ' + team.count + ' characters';
+  byId('sheet-art').src = sheet;
   describeTeam(team);
   const items = crew.filter(person => person.dept === team.id).map(person => {
     const card = button('', () => {
@@ -61,10 +65,17 @@ departments.forEach(from => {
 });
 function showStory(story) {
   mark(byId('stories'),stories.indexOf(story)); text('episode',story.number); text('story-title',story.title); text('synopsis',story.description);
-  const video=byId('film'); video.pause(); video.poster=asset+'scenes/'+story.id+'.jpg';
+  const image = asset + 'scenes/' + story.id + '.jpg?v=full-art';
+  byId('story-link').href = image;
+  byId('scene-art').alt = story.title + ' · ' + story.description;
+  byId('scene-art').src = image;
+  const video=byId('film'); video.pause(); video.poster=image;
   video.src='../../animation/previews/'+story.id+'.mp4'; video.setAttribute('aria-label',story.title+' · six-second excerpt');
   video.defaultPlaybackRate=Number(byId('speed').value); video.playbackRate=video.defaultPlaybackRate;
 }
+byId('excerpt').addEventListener('toggle', () => {
+  if (!byId('excerpt').open) byId('film').pause();
+});
 byId('speed').onchange = e => { byId('film').defaultPlaybackRate=byId('film').playbackRate=Number(e.target.value); };
 stories.forEach(story => byId('stories').append(button(story.title, () => showStory(story))));
 selectTeam(departments[0]); showStory(stories[0]);
