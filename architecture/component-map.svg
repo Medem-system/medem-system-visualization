@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="765" viewBox="0 0 1000 765" role="img" aria-labelledby="title desc">
+<title id="title">Component map by primary responsibility</title><desc id="desc">The fifty public character aliases are grouped into seven departments. A matching text table is in the character catalogue.</desc>
+<rect width="1000" height="765" fill="#121f1e"/>
+<g font-family="Arial, sans-serif"><text x="35" y="46" font-size="29" fill="#f3ead8">Component map</text><text x="35" y="75" font-size="17" fill="#c7cfc9">50 public roles grouped by primary responsibility · January 2027</text>
+<rect x="28" y="96" width="944" height="84" rx="4" fill="#20312f"/>
+<rect x="28" y="96" width="5" height="84" fill="#cbb37c"/>
+<text x="47" y="130" font-size="18" fill="#cbb37c">Market data</text>
+<text x="47" y="156" font-size="14" fill="#d2dacf">4 portraits</text>
+<text x="270" y="119" font-size="15" fill="#f5f0e2">Scout</text>
+<text x="444" y="119" font-size="15" fill="#f5f0e2">Recorder</text>
+<text x="618" y="119" font-size="15" fill="#f5f0e2">Surveyor</text>
+<text x="792" y="119" font-size="15" fill="#f5f0e2">Interpreter</text>
+<rect x="28" y="189" width="944" height="84" rx="4" fill="#20312f"/>
+<rect x="28" y="189" width="5" height="84" fill="#9fcab4"/>
+<text x="47" y="223" font-size="18" fill="#9fcab4">Decision desk</text>
+<text x="47" y="249" font-size="14" fill="#d2dacf">8 portraits</text>
+<text x="270" y="212" font-size="15" fill="#f5f0e2">Conductor</text>
+<text x="444" y="212" font-size="15" fill="#f5f0e2">Relay</text>
+<text x="618" y="212" font-size="15" fill="#f5f0e2">Lookout</text>
+<text x="792" y="212" font-size="15" fill="#f5f0e2">Examiner</text>
+<text x="270" y="235" font-size="15" fill="#f5f0e2">Timekeeper</text>
+<text x="444" y="235" font-size="15" fill="#f5f0e2">Chart Reader</text>
+<text x="618" y="235" font-size="15" fill="#f5f0e2">Gatekeeper</text>
+<text x="792" y="235" font-size="15" fill="#f5f0e2">Coordinator</text>
+<rect x="28" y="282" width="944" height="84" rx="4" fill="#20312f"/>
+<rect x="28" y="282" width="5" height="84" fill="#b0c9d5"/>
+<text x="47" y="316" font-size="18" fill="#b0c9d5">Execution &amp; protection</text>
+<text x="47" y="342" font-size="14" fill="#d2dacf">12 portraits</text>
+<text x="270" y="305" font-size="15" fill="#f5f0e2">Courier</text>
+<text x="444" y="305" font-size="15" fill="#f5f0e2">Console Pilot</text>
+<text x="618" y="305" font-size="15" fill="#f5f0e2">Stop Marshal</text>
+<text x="792" y="305" font-size="15" fill="#f5f0e2">Clock Keeper</text>
+<text x="270" y="328" font-size="15" fill="#f5f0e2">Pathfinder</text>
+<text x="444" y="328" font-size="15" fill="#f5f0e2">Seat Steward</text>
+<text x="618" y="328" font-size="15" fill="#f5f0e2">Shield Keeper</text>
+<text x="792" y="328" font-size="15" fill="#f5f0e2">Budget Clerk</text>
+<text x="270" y="351" font-size="15" fill="#f5f0e2">Dispatcher</text>
+<text x="444" y="351" font-size="15" fill="#f5f0e2">Messenger</text>
+<text x="618" y="351" font-size="15" fill="#f5f0e2">State Keeper</text>
+<text x="792" y="351" font-size="15" fill="#f5f0e2">Recovery Mechanic</text>
+<rect x="28" y="375" width="944" height="84" rx="4" fill="#20312f"/>
+<rect x="28" y="375" width="5" height="84" fill="#d0bfa1"/>
+<text x="47" y="409" font-size="18" fill="#d0bfa1">Records &amp; statistics</text>
+<text x="47" y="435" font-size="14" fill="#d2dacf">4 portraits</text>
+<text x="270" y="398" font-size="15" fill="#f5f0e2">Counter</text>
+<text x="444" y="398" font-size="15" fill="#f5f0e2">Archivist</text>
+<text x="618" y="398" font-size="15" fill="#f5f0e2">Safe Keeper</text>
+<text x="792" y="398" font-size="15" fill="#f5f0e2">Ledger Keeper</text>
+<rect x="28" y="468" width="944" height="84" rx="4" fill="#20312f"/>
+<rect x="28" y="468" width="5" height="84" fill="#a7b6ce"/>
+<text x="47" y="502" font-size="18" fill="#a7b6ce">Research observatory</text>
+<text x="47" y="528" font-size="14" fill="#d2dacf">10 portraits</text>
+<text x="270" y="491" font-size="15" fill="#f5f0e2">Night Observer</text>
+<text x="444" y="491" font-size="15" fill="#f5f0e2">Trace Reader</text>
+<text x="618" y="491" font-size="15" fill="#f5f0e2">File Clerk</text>
+<text x="792" y="491" font-size="15" fill="#f5f0e2">Detective</text>
+<text x="270" y="514" font-size="15" fill="#f5f0e2">Watchmaker</text>
+<text x="444" y="514" font-size="15" fill="#f5f0e2">Reviewer</text>
+<text x="618" y="514" font-size="15" fill="#f5f0e2">Map Maker</text>
+<text x="792" y="514" font-size="15" fill="#f5f0e2">Alarm Keeper</text>
+<text x="270" y="537" font-size="15" fill="#f5f0e2">Trend Reader</text>
+<text x="444" y="537" font-size="15" fill="#f5f0e2">Field Scholar</text>
+<rect x="28" y="561" width="944" height="84" rx="4" fill="#20312f"/>
+<rect x="28" y="561" width="5" height="84" fill="#d3ac83"/>
+<text x="47" y="595" font-size="18" fill="#d3ac83">Copy operations</text>
+<text x="47" y="621" font-size="14" fill="#d2dacf">2 portraits</text>
+<text x="270" y="584" font-size="15" fill="#f5f0e2">Mirror Operator</text>
+<text x="444" y="584" font-size="15" fill="#f5f0e2">Copy Clerk</text>
+<rect x="28" y="654" width="944" height="84" rx="4" fill="#20312f"/>
+<rect x="28" y="654" width="5" height="84" fill="#abd0bc"/>
+<text x="47" y="688" font-size="18" fill="#abd0bc">Communications</text>
+<text x="47" y="714" font-size="14" fill="#d2dacf">10 portraits</text>
+<text x="270" y="677" font-size="15" fill="#f5f0e2">Herald</text>
+<text x="444" y="677" font-size="15" fill="#f5f0e2">Signal Bell</text>
+<text x="618" y="677" font-size="15" fill="#f5f0e2">Postmaster</text>
+<text x="792" y="677" font-size="15" fill="#f5f0e2">Line Keeper</text>
+<text x="270" y="700" font-size="15" fill="#f5f0e2">Announcer</text>
+<text x="444" y="700" font-size="15" fill="#f5f0e2">Directory Guide</text>
+<text x="618" y="700" font-size="15" fill="#f5f0e2">Calendar Keeper</text>
+<text x="792" y="700" font-size="15" fill="#f5f0e2">Press Officer</text>
+<text x="270" y="723" font-size="15" fill="#f5f0e2">Console Guide</text>
+<text x="444" y="723" font-size="15" fill="#f5f0e2">Key Keeper</text>
+</g></svg>

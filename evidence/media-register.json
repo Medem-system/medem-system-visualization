@@ -1,0 +1,997 @@
+{
+  "source_families": {
+    "factory-art": {
+      "source": "Factory studio production still",
+      "source_sha256": "eeb2eb34d11928d8c9516b83c99340c1ce65495546f23f5dfb44619693d92912"
+    },
+    "storyboard-page-01": {
+      "source": "Owner-supplied eight-episode storyboard, page 1",
+      "source_sha256": "ae2b2ce2208471e2a5df651a18957177409f074aaacf2201ab6fc267722f38f7"
+    },
+    "storyboard-page-02": {
+      "source": "Owner-supplied eight-episode storyboard, page 2",
+      "source_sha256": "ae2b2ce2208471e2a5df651a18957177409f074aaacf2201ab6fc267722f38f7"
+    },
+    "storyboard-page-03": {
+      "source": "Owner-supplied eight-episode storyboard, page 3",
+      "source_sha256": "ae2b2ce2208471e2a5df651a18957177409f074aaacf2201ab6fc267722f38f7"
+    },
+    "storyboard-page-04": {
+      "source": "Owner-supplied eight-episode storyboard, page 4",
+      "source_sha256": "ae2b2ce2208471e2a5df651a18957177409f074aaacf2201ab6fc267722f38f7"
+    },
+    "storyboard-page-05": {
+      "source": "Owner-supplied eight-episode storyboard, page 5",
+      "source_sha256": "ae2b2ce2208471e2a5df651a18957177409f074aaacf2201ab6fc267722f38f7"
+    },
+    "storyboard-page-06": {
+      "source": "Owner-supplied eight-episode storyboard, page 6",
+      "source_sha256": "ae2b2ce2208471e2a5df651a18957177409f074aaacf2201ab6fc267722f38f7"
+    },
+    "storyboard-page-07": {
+      "source": "Owner-supplied eight-episode storyboard, page 7",
+      "source_sha256": "ae2b2ce2208471e2a5df651a18957177409f074aaacf2201ab6fc267722f38f7"
+    },
+    "storyboard-page-08": {
+      "source": "Owner-supplied eight-episode storyboard, page 8",
+      "source_sha256": "ae2b2ce2208471e2a5df651a18957177409f074aaacf2201ab6fc267722f38f7"
+    },
+    "department-sheet-intake": {
+      "source": "Market data cast contact sheet",
+      "source_sha256": "ab4c76109650081aa1722e0d8c87da8c78ec6d278eb0e27a57d276dff900819e"
+    },
+    "department-sheet-decisions": {
+      "source": "Decision desk cast contact sheet",
+      "source_sha256": "bd8db288357372d889853e02f7c208f7f22ed7ab3765e06a3614723f75426fd3"
+    },
+    "department-sheet-operations": {
+      "source": "Execution & protection cast contact sheet",
+      "source_sha256": "d4605931e606bc87f9afdd9456152b49e1b4572f381386f43bfee4b0d3e7234f"
+    },
+    "department-sheet-records": {
+      "source": "Records & statistics cast contact sheet",
+      "source_sha256": "9b19f3e0e5fa970244eaf699a69e1bc4f5ffbad7766afb2396658f115b378767"
+    },
+    "department-sheet-observation": {
+      "source": "Research observatory cast contact sheet",
+      "source_sha256": "a8d8bef35dee9bc9cb6ce7de21e984738efc7dec6d84a5e73370bb3a7d5c887e"
+    },
+    "department-sheet-copies": {
+      "source": "Copy operations cast contact sheet",
+      "source_sha256": "5ec1018fe119d431a127d04211c5446d6a8dd6e4312cf96c4a0d36c297959a39"
+    },
+    "department-sheet-interfaces": {
+      "source": "Communications cast contact sheet",
+      "source_sha256": "2faf00cd5c28540dc1e28c4d5a12b18b94c7a79c2e137b500981ed240cebc44c"
+    }
+  },
+  "files": [
+    {
+      "file": "animation/previews/cafeteria.mp4",
+      "sha256": "4a847bb945036be9c0be4f0d1494bd97f30e834c2e30e27881c6b54a69d9aeb4",
+      "inputs": [
+        "storyboard-page-08"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
+      "rendered_wav_sha256": "2cdc4f7e058025303eae7d23c9b0c05c648f3ea0dffcbc8f95aa3db5869344c6"
+    },
+    {
+      "file": "animation/previews/codex-audit.mp4",
+      "sha256": "ebf497a48523ef58031c80eae5491882eb489c0496c52f3d4c217b5ed8dca29d",
+      "inputs": [
+        "storyboard-page-05"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
+      "rendered_wav_sha256": "7e9b789cd779bc913f5c7c4ebba6f37e5a413092a8a7832b297a0b686e3ac1b9"
+    },
+    {
+      "file": "animation/previews/december-review.mp4",
+      "sha256": "245f32f6461dc5d80b5ea7d57fc7dc1a927b7819d9cf4137e0f20596d92d7a9c",
+      "inputs": [
+        "storyboard-page-03"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
+      "rendered_wav_sha256": "351c3e5979d6a6abc73e6cabedb6ba2e268243342b3c8db1fba29793eb7f8451"
+    },
+    {
+      "file": "animation/previews/factory.mp4",
+      "sha256": "11baaf2b18c5e2efa175962476c10812d12c61e80d79b92146f44254e2501077",
+      "inputs": [
+        "factory-art"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
+      "rendered_wav_sha256": "b01de9d77c371ca649afa3496efe02928f9b212040470b470018c501a2a3ecaa"
+    },
+    {
+      "file": "animation/previews/new-year-party.mp4",
+      "sha256": "eb786dc0316b19e7806e2c749cfbe08e3002c3f8e40064a2c09291d3f55e95e6",
+      "inputs": [
+        "storyboard-page-06"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
+      "rendered_wav_sha256": "8e6f4e26f80902327e8682360fd3e01a638949a35633998080b1bad4f0f290f6"
+    },
+    {
+      "file": "animation/previews/night-shift.mp4",
+      "sha256": "02907afa3eb216e41b8186b0959a19e179736de8898b65a6073d7921cc23474d",
+      "inputs": [
+        "storyboard-page-01"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
+      "rendered_wav_sha256": "614b151586c51b11cae43da3595d1e3129882f77e9e5b5933161d21dad6ec62e"
+    },
+    {
+      "file": "animation/previews/release-day.mp4",
+      "sha256": "d5e465bca117e74fd4c9339eb8fb7d4d62b4c727776f540e6c07d8941c10cea1",
+      "inputs": [
+        "storyboard-page-07"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
+      "rendered_wav_sha256": "177cd846238cee84580afa9b52156b4adebb1cb0a8761438dc3fd23287b53c48"
+    },
+    {
+      "file": "animation/previews/research-lab.mp4",
+      "sha256": "83a9534df97a658f007a563cb1e07c429b2bb890fd8deffde22738dc3df9a099",
+      "inputs": [
+        "storyboard-page-04"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
+      "rendered_wav_sha256": "1a5345fc27ffa479da72071b5fc41fe3156d307dab607a904136771792e02617"
+    },
+    {
+      "file": "animation/previews/riskguard-office.mp4",
+      "sha256": "16f17ac2630fe1fcd3518737f726e60ed838a09d71b0b60e7fd9c6fabc6e427e",
+      "inputs": [
+        "storyboard-page-02"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
+      "rendered_wav_sha256": "2e329b13f8570e22116795b1fb82a8ce8598d6270da3fa29c218eb9511ba853f"
+    },
+    {
+      "file": "animation/the-robot-chronicles.mp4",
+      "sha256": "c21fc8fba43ddb94ac4cce0fbd25d2283f33ddd45fe6734f67c9fd836200c262",
+      "inputs": [
+        "storyboard-page-01",
+        "storyboard-page-02",
+        "storyboard-page-03",
+        "storyboard-page-04",
+        "storyboard-page-05",
+        "storyboard-page-06",
+        "storyboard-page-07",
+        "storyboard-page-08"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
+      "rendered_wav_sha256": "87349c41ecf3b706756cf8c14db2940b6a0c9079a9221fbdcfe36d73cb6370cf"
+    },
+    {
+      "file": "architecture/component-map.svg",
+      "sha256": "9e3ec04c9a9a2f20ffefcaa6aeb36b9e8bf9172b05e7fafe3116ef853da87c15",
+      "inputs": [
+        "Curated component and department register"
+      ],
+      "third_party": "No studio illustration or recording embedded.",
+      "status": "Eligible for portfolio display subject to owner approval.",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Vector diagram or screenshot of the textual department matrix.",
+      "tools": "Repository SVG markup or local Chrome capture"
+    },
+    {
+      "file": "architecture/method.svg",
+      "sha256": "40124a7afb866e5fe3d9fff4199f2a814d7f3a711db76c2660e59c9193a9c1e0",
+      "inputs": [
+        "Curated component and department register"
+      ],
+      "third_party": "No studio illustration or recording embedded.",
+      "status": "Eligible for portfolio display subject to owner approval.",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Vector diagram or screenshot of the textual department matrix.",
+      "tools": "Repository SVG markup or local Chrome capture"
+    },
+    {
+      "file": "assets/command-centre.jpg",
+      "sha256": "cfc067e9321481edf2eaaf329f0b204e54692e60f181378595c4430f55c56f5a",
+      "inputs": [
+        "storyboard-page-05"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Screenshot of atlas interface incorporating studio illustration.",
+      "tools": "Local Chrome screenshot"
+    },
+    {
+      "file": "assets/crew/copies-copy-clerk.jpg",
+      "sha256": "6a986b635e30b2c3479b6a638eb6f7ee515321258f0158c189a9c8b134094479",
+      "inputs": [
+        "department-sheet-copies"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/copies-mirror-operator.jpg",
+      "sha256": "922d453dc704952daad28798c2a25c27e33dd9a20635eccfd3c65bbcfd4fb990",
+      "inputs": [
+        "department-sheet-copies"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/decisions-chart-reader.jpg",
+      "sha256": "b0d3b2ddd9a4646ec589e28122eca9b5f91dbeb1799cb3f510127f5051ec63fc",
+      "inputs": [
+        "department-sheet-decisions"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/decisions-conductor.jpg",
+      "sha256": "344c2cf6cda8aa163896baa2624801315c6f5c019a66d8af3ef606d5594c1a5d",
+      "inputs": [
+        "department-sheet-decisions"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/decisions-coordinator.jpg",
+      "sha256": "f0dbf6af4d383e191dbfec2611b0b2ff73706c4ca9d4cacad33f1e8c7c5463ca",
+      "inputs": [
+        "department-sheet-decisions"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/decisions-examiner.jpg",
+      "sha256": "ede0ba7e6380ab3de6eea792ee6b4981725824a0df5709c790a4c12b6bdc9441",
+      "inputs": [
+        "department-sheet-decisions"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/decisions-gatekeeper.jpg",
+      "sha256": "5cd7bce31f140ef27ed74904a21ba58c999fcf7abbd47f2421594c1bc2c2494d",
+      "inputs": [
+        "department-sheet-decisions"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/decisions-lookout.jpg",
+      "sha256": "20ff8086410b5980848d17f463eab0e2b42a3f5569766ea3d93269e723e9e0d4",
+      "inputs": [
+        "department-sheet-decisions"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/decisions-relay.jpg",
+      "sha256": "36b9de411269f465700d99c9f46175ac345b0d1de463d247995f1010a2eb5101",
+      "inputs": [
+        "department-sheet-decisions"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/decisions-timekeeper.jpg",
+      "sha256": "74372378281cf4474c682b439eefff5b2a47f364716ac6d09b98b23ecf76c468",
+      "inputs": [
+        "department-sheet-decisions"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/intake-interpreter.jpg",
+      "sha256": "1a90b0dae14ffc8d69d17e2ff4b71dc44f9f4061dd4950cfd0198f6e69c31ea1",
+      "inputs": [
+        "department-sheet-intake"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/intake-recorder.jpg",
+      "sha256": "c2eba218f2ee37556529302c6ea70687b8d444cfc8a821192da1b9e0c677b443",
+      "inputs": [
+        "department-sheet-intake"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/intake-scout.jpg",
+      "sha256": "debcb3c806de2e34505b3bbed917fd13af7a48d1177805d0618f01ac958f48b9",
+      "inputs": [
+        "department-sheet-intake"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/intake-surveyor.jpg",
+      "sha256": "93fc71520702687a70c4a18d602f5806dabd7cb0325311e515f0aeb9017cbeb1",
+      "inputs": [
+        "department-sheet-intake"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/interfaces-announcer.jpg",
+      "sha256": "15bbe292b870d36d8cbea318aa08c29f7ff87d5d737375b1cc682bce976eaeea",
+      "inputs": [
+        "department-sheet-interfaces"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/interfaces-calendar-keeper.jpg",
+      "sha256": "fb7407b82c77f773bdfd0cd34fb7618b584f35be6f9b96ee0af537d2835bef40",
+      "inputs": [
+        "department-sheet-interfaces"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/interfaces-console-guide.jpg",
+      "sha256": "d5ab8a999e8df4dcfc53e093fcb866c9ccf18b026654f411dcea412fcf64cfc4",
+      "inputs": [
+        "department-sheet-interfaces"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/interfaces-directory-guide.jpg",
+      "sha256": "2d36ccdb766fa9652ffb512634afc74b85e2c0568fcea035b03178efda0b4b75",
+      "inputs": [
+        "department-sheet-interfaces"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/interfaces-herald.jpg",
+      "sha256": "bc8549f1f2fe24d9b151a98d4f9842dae5930650806c8fe70b9446305c80dbdd",
+      "inputs": [
+        "department-sheet-interfaces"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/interfaces-key-keeper.jpg",
+      "sha256": "a2fa5ff0e769f68dfab3c869554a058a5d25f8b2014ca4e21c039549646db593",
+      "inputs": [
+        "department-sheet-interfaces"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/interfaces-line-keeper.jpg",
+      "sha256": "a7ba4b7a1cd0293d2389219ba94b2ce776d9094b2c7ae76e22618609340eaf93",
+      "inputs": [
+        "department-sheet-interfaces"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/interfaces-postmaster.jpg",
+      "sha256": "2ba1fd1ca8ec7f3358713b3b0d2af0d64ceb256f0837baa63efb2def97f76c3f",
+      "inputs": [
+        "department-sheet-interfaces"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/interfaces-press-officer.jpg",
+      "sha256": "cd593ed1c125d29325c0aa725b71a9cd0d03d5f9a60e4fd4093374a41c47b292",
+      "inputs": [
+        "department-sheet-interfaces"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/interfaces-signal-bell.jpg",
+      "sha256": "97eee8e74d3aaa79f1a5536bd65d953364f0d101d14890b97b4ec77020d33266",
+      "inputs": [
+        "department-sheet-interfaces"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/observation-alarm-keeper.jpg",
+      "sha256": "b335e15352ed6b5c5f3a35b41b1d19ab273d880b545f17ce45b4957ffccf7e01",
+      "inputs": [
+        "department-sheet-observation"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/observation-detective.jpg",
+      "sha256": "e5e4db4becfa73fe152e55cf98e0773320fd305326f7c6f178d10987d8efa4af",
+      "inputs": [
+        "department-sheet-observation"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/observation-field-scholar.jpg",
+      "sha256": "9fd88eb1d49d7edb3115c0401812067e223b380862540f95f272a53d6df37100",
+      "inputs": [
+        "department-sheet-observation"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/observation-file-clerk.jpg",
+      "sha256": "523b2a0d03d21f04683e08daa3cd874e3227e6168f4f8a473f63eb01a36e43bd",
+      "inputs": [
+        "department-sheet-observation"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/observation-map-maker.jpg",
+      "sha256": "9889f5d23e338d64299681601caf133c1132defb0ac11f635f8bb1cbe303bc5e",
+      "inputs": [
+        "department-sheet-observation"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/observation-night-observer.jpg",
+      "sha256": "e5159eef597ad167be8bd5995b84302269a115d1cb708e17be6889cb4210da1f",
+      "inputs": [
+        "department-sheet-observation"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/observation-reviewer.jpg",
+      "sha256": "d1ceb0a7ad21e2052a73b79b47848e2b89f8b65312bc0a0d795fb4cac6273cf7",
+      "inputs": [
+        "department-sheet-observation"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/observation-trace-reader.jpg",
+      "sha256": "a7dc2373a53ebb827dd6df135869a6e3a732b3202ae20eabf3d8bf61cebd7d04",
+      "inputs": [
+        "department-sheet-observation"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/observation-trend-reader.jpg",
+      "sha256": "bed600823ea92ede16a3b25744feb548f57d19bc1cedb93dc3122b420968e026",
+      "inputs": [
+        "department-sheet-observation"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/observation-watchmaker.jpg",
+      "sha256": "d95f0dd0c56c9dcb911d1400da740c4f826f4d3bf567f0a49bf904e309304554",
+      "inputs": [
+        "department-sheet-observation"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/operations-budget-clerk.jpg",
+      "sha256": "c318018be819a3a5870e5a9b6c97ee5c2cca518e76ab6921bc182261c18bc99c",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/operations-clock-keeper.jpg",
+      "sha256": "5821df2f257d0881fc23bd2fe09d06181c908e293af95a2f0319238f37811d5e",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/operations-console-pilot.jpg",
+      "sha256": "387b3f14114dea3fbaefbe5f5f9c500a2f5abb08f2874fbd54128a55ef707f77",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/operations-courier.jpg",
+      "sha256": "098e5d442524e907a2ae523f9d40a15d737444056cb37a03d075cec268a87b9d",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/operations-dispatcher.jpg",
+      "sha256": "e3a0d403a151cf23663a4002ec979ff41b29e736e9ee0a2a71222ecbeead7eff",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/operations-messenger.jpg",
+      "sha256": "4fec83fc742d38fa537a2f6b84cdec0df9f99c09c17932e3812807af2e1a968c",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/operations-pathfinder.jpg",
+      "sha256": "eb35c7063d2003c286495e964bdc243b8481dc7a75c58b9fb40e6351ca7bc3ab",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/operations-recovery-mechanic.jpg",
+      "sha256": "2bd550fb5806a105611e408c7ecc0bfa5aa609a28385c2dfdf603b9258e2a958",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/operations-seat-steward.jpg",
+      "sha256": "3f101765d0ebad228a5427b74338c7179c5745ff3dba26f4869b9e3d1959f41a",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/operations-shield-keeper.jpg",
+      "sha256": "c84fbc0de456f5733ec48aedd8d951db5218e04e3c317bce23d4527a40828fe9",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/operations-state-keeper.jpg",
+      "sha256": "da4b141de41ed5a11f7342462fc19df97515b5db584aa43daa560f96e3b79a0f",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/operations-stop-marshal.jpg",
+      "sha256": "a3d93c82b86e38b6c2647894d94f3e10ad12b4795aa7232b9be5606169935366",
+      "inputs": [
+        "department-sheet-operations"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/records-archivist.jpg",
+      "sha256": "ef05018da4d5af4776fd0dec0c80ac013cf7cbef8701f39af2cc0df068272b7e",
+      "inputs": [
+        "department-sheet-records"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/records-counter.jpg",
+      "sha256": "cc7399fed186fe28978989f2be14f64bcd43969f962c010ade87f2a63a4d33fd",
+      "inputs": [
+        "department-sheet-records"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/records-ledger-keeper.jpg",
+      "sha256": "0a002492be06ac2f3b8bb88dd53f65456bce726214c96328b46b3335553c3267",
+      "inputs": [
+        "department-sheet-records"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/crew/records-safe-keeper.jpg",
+      "sha256": "2f7623a81cebeb2143d7b1a10ab725499ffe3bfcbb972bdcf9e97dbdf82b88e2",
+      "inputs": [
+        "department-sheet-records"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Role portrait cropped from the department sheet in the studio atlas, then recompressed. JPEG reproduced byte-for-byte from studio WebP.",
+      "tools": "Studio cast tooling, Pillow"
+    },
+    {
+      "file": "assets/department-view.jpg",
+      "sha256": "486d1d03d5b1f1be83f4f836506a22ebc914779e907684f8cd0ccb7fb2419150",
+      "inputs": [
+        "department-sheet-decisions"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Screenshot of atlas interface incorporating studio illustration.",
+      "tools": "Local Chrome screenshot"
+    },
+    {
+      "file": "assets/dependency-matrix.jpg",
+      "sha256": "adcdc1804519abcb7ff3d87c8775819885d56727fe533004272a59ecfa606866",
+      "inputs": [
+        "Curated component and department register"
+      ],
+      "third_party": "No studio illustration or recording embedded.",
+      "status": "Eligible for portfolio display subject to owner approval.",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Vector diagram or screenshot of the textual department matrix.",
+      "tools": "Repository SVG markup or local Chrome capture"
+    },
+    {
+      "file": "assets/scenes/cafeteria.jpg",
+      "sha256": "b68d365ac020e83e6df4cae46e18b11ab108874d15f9bf552772221f12fa4ec7",
+      "inputs": [
+        "storyboard-page-08"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
+      "tools": "PDFium and Pillow"
+    },
+    {
+      "file": "assets/scenes/codex-audit.jpg",
+      "sha256": "96aae698c9e26f680ad03efb20072b7712ada807f4d3b7123d3377e4823d08f3",
+      "inputs": [
+        "storyboard-page-05"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
+      "tools": "PDFium and Pillow"
+    },
+    {
+      "file": "assets/scenes/december-review.jpg",
+      "sha256": "b4a4c1687f23c624e164059192d550ac1a15aa8af4a7856dd89c90a0054821de",
+      "inputs": [
+        "storyboard-page-03"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
+      "tools": "PDFium and Pillow"
+    },
+    {
+      "file": "assets/scenes/factory.jpg",
+      "sha256": "dbf455ea84c7a4209acf2036c6bc999e0ed950a5abc96f53f7de8d3cadaea410",
+      "inputs": [
+        "factory-art"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
+      "tools": "PDFium and Pillow"
+    },
+    {
+      "file": "assets/scenes/new-year-party.jpg",
+      "sha256": "a9e123bca1e7b64c40ff6ca0a62c1623275e5f5b15cc984f9741a326ab806d7f",
+      "inputs": [
+        "storyboard-page-06"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
+      "tools": "PDFium and Pillow"
+    },
+    {
+      "file": "assets/scenes/night-shift.jpg",
+      "sha256": "6ba2416cdee64f55c3a4d6d3f9f3c337de95601f9a1cce63e5a789836c6c0e4e",
+      "inputs": [
+        "storyboard-page-01"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
+      "tools": "PDFium and Pillow"
+    },
+    {
+      "file": "assets/scenes/release-day.jpg",
+      "sha256": "2ff9ce8e370981a99024f6bdd7d00b95fd37cbe9b5078a0c44fa21b4515c5d9c",
+      "inputs": [
+        "storyboard-page-07"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
+      "tools": "PDFium and Pillow"
+    },
+    {
+      "file": "assets/scenes/research-lab.jpg",
+      "sha256": "e1f7241242b22f8eed62a493ee3fcbb9589a8b583a9e2aafdb0112386199b2f5",
+      "inputs": [
+        "storyboard-page-04"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
+      "tools": "PDFium and Pillow"
+    },
+    {
+      "file": "assets/scenes/riskguard-office.jpg",
+      "sha256": "c508f5dcfd771fb5b0a03bbb0a623c68422336fcb759d642f25d0d9363675ef5",
+      "inputs": [
+        "storyboard-page-02"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Cropped and re-encoded storyboard region or factory production still.",
+      "tools": "PDFium and Pillow"
+    },
+    {
+      "file": "presentation/visualization-brief.pdf",
+      "sha256": "fef650c48065869369cb97027e2c26f7196a1aeae4b728c3d33a77ff236f308b",
+      "inputs": [
+        "storyboard-page-05"
+      ],
+      "third_party": "No external recordings in the release audio. Underlying visual inputs require origin review.",
+      "status": "REVIEW ONLY — source image generation evidence outstanding",
+      "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
+      "transformation": "Typeset one-page brief with audit illustration.",
+      "tools": "ReportLab and Pillow"
+    }
+  ]
+}
