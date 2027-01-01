@@ -1,6 +1,6 @@
 # Media provenance and release decision
 
-**Owner authorization for public portfolio display.** Jelena Fjodorova confirms that she created the seven department character sheets, eight storyboard illustrations and *Trading Operations Factory* with ChatGPT. She confirms her right to publish the illustrations and their reference materials and authorizes release of this edition on GitHub and GitHub Pages.
+**Owner authorization for public portfolio display.** The project owner, credited publicly as MEDEM, confirms co-creation of the seven department character sheets, eight storyboard illustrations and *Trading Operations Factory* with ChatGPT. The owner confirms the right to publish the illustrations and their reference materials and has authorized this GitHub and GitHub Pages edition. The named declaration is retained privately.
 
 | Material | Basis for inclusion |
 |---|---|

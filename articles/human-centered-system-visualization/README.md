@@ -1,6 +1,6 @@
 # From System Architecture to Human Understanding: The MEDEM Visualization Case
 
-**Jelena Fjodorova · Product owner and visualization methodology designer**  
+**MEDEM · Product owner and visualization methodology designer**  
 [Читать по-русски](README_RU.md) · [Open the atlas locally](../../index.html)
 
 Imagine joining an operating team and reading that a request has been accepted. Can you tell whether someone reserved capacity, submitted an order or confirmed its outcome? All three events might fit under a green checkmark. Acting on the wrong interpretation could mean reporting success while the request is still on hold.
@@ -57,6 +57,6 @@ In an AI workflow, the same fields could distinguish the system that recommends 
 
 ## Ownership and evidence
 
-Jelena Fjodorova set the engineering question and product requirements, defined the functional structure, designed the visual method, coordinated the AI-assisted workflow and directed the creative work. She set the acceptance criteria and reviewed the outcomes. AI tools assisted analysis, writing, software implementation, illustration and multimedia production. The release includes the audio synthesis source so a reviewer can inspect how the machine voices and music were made.
+MEDEM set the engineering question and product requirements, defined the functional structure, designed the visual method, coordinated the AI-assisted workflow and directed the creative work. She set the acceptance criteria and reviewed the outcomes. AI tools assisted analysis, writing, software implementation, illustration and multimedia production. The release includes the audio synthesis source so a reviewer can inspect how the machine voices and music were made.
 
 The validation checks cover 50 role dialogs, seven departments, 28 selectable directions, nine individual clips and the full film. They exercise keyboard navigation, playback speed, local static hosting and mobile-width layout. They establish what the interface did in the test environment. We have no measured onboarding-time reduction, productivity gain or physical iPhone result. A future study could ask new readers to distinguish permission, submission and confirmation, record their errors, and compare the results with an ordinary system diagram. That would test the human understanding this design was built to support. [Verification record](../../evidence/README.md) · [Media provenance](../../MEDIA_RIGHTS.md)

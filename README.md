@@ -2,7 +2,7 @@
 
 ![Command centre of the offline system atlas](assets/command-centre.jpg)
 
-Who observes an event, who can stop a request, and who executes it? Jelena Fjodorova designed a way to answer those questions about an existing software system. A reader can inspect a component’s authority, follow a department handoff and recognize the same responsibility in a visual story.
+Who observes an event, who can stop a request, and who executes it? MEDEM designed a way to answer those questions about an existing software system. A reader can inspect a component’s authority, follow a department handoff and recognize the same responsibility in a visual story.
 
 **[Explore Interactive Demo ↗](https://medem-system.github.io/medem-system-visualization/)** · [Local entry](index.html) · [One-page recruiter brief](presentation/visualization-brief.pdf) · [Русская версия](README_RU.md)
 
@@ -28,6 +28,6 @@ The shield reappears at the checkpoint in *RiskGuard Office*. In *MEDEM Cafeteri
 
 ## Authorship and review
 
-Jelena Fjodorova defined the engineering problem and product requirements, designed the functional structure and visualization method, coordinated the AI-assisted workflow, directed the creative work and reviewed its quality. AI tools assisted analysis, implementation, documentation, illustration and multimedia production.
+MEDEM defined the engineering problem and product requirements, designed the functional structure and visualization method, coordinated the AI-assisted workflow, directed the creative work and reviewed its quality. AI tools assisted analysis, implementation, documentation, illustration and multimedia production.
 
 [Case study and REDUSDT example](docs/case-study.md) · [Methodology](docs/methodology.md) · [Verification](evidence/README.md) · [Media and release review](evidence/media-review.md) · [Pages preparation](docs/pages.md) · [Media rights and source register](MEDIA_RIGHTS.md)
