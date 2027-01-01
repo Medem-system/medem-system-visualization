@@ -10,7 +10,7 @@ Workshop figures, profit displays and test counts belong to a fictional simulati
 
 [![The factory floor](../assets/scenes/factory.jpg)](previews/factory.mp4)
 
-The crew gathers at the consoles. Follow the operators rather than the numbers on the wall. [Play prologue · 6 s](previews/factory.mp4)
+The crew gathers at the consoles. Follow the operators rather than the numbers on the wall. [Play prologue · 16 s](previews/factory.mp4)
 
 ### Episode 01 · Night Shift
 

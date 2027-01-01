@@ -1,6 +1,6 @@
 # Picture and sound review
 
-The original portfolio montage uses crops of the studio artwork. The baseline review sampled the full feature at two frames per second (246 images) and visually inspected five positions per episode alongside the recognized text. The crop excludes a legible operational parameter found in an earlier release-day frame. The figures remaining on workshop signs are fictional. This sampling establishes the scope of the picture review.
+The earlier portfolio montage used crops of the studio artwork. The baseline review sampled the full feature at two frames per second (246 images) and visually inspected five positions per episode alongside the recognized text. The crop excludes a legible operational parameter found in an earlier release-day frame. The figures remaining on workshop signs are fictional. This sampling establishes the scope of the picture review.
 
 For the earlier six-second preview edition each of the ten compressed video streams was compared with its accepted predecessor. Every stream matched, including the separate factory prologue. The replacement mux discarded source chapters, source metadata and all original audio streams. It paired the retained picture with a new stereo AAC track. File-specific derivations and redistribution decisions appear in the [media register](media-register.json) and [rights review](../MEDIA_RIGHTS.md).
 
@@ -8,6 +8,8 @@ The new film can be opened from disk. The eight season scenes have a [timed text
 
 The atlas also offers seven full team illustrations and nine scene stills at their original aspect ratios. Public nameplates and replacement console labels are flattened into these JPEGs. Full-size links open the same reviewed images that the page displays.
 
-The eight individual episodes now use 384 frames each at the studio dimensions and frame rate. Public sign replacements track moving nameplates in RiskGuard Office and Release Day. The prologue and combined montage retain their earlier framing.
+The eight individual episodes now use 384 frames each at the studio dimensions and frame rate. Public sign replacements track moving nameplates in RiskGuard Office and Release Day. The current prologue uses the full 1280 × 720 studio frame with the same public sign replacements as its poster. The current montage uses the reviewed full-width episode frames throughout.
 
 For the eight full episodes the release review sampled every whole second and the last frame (136 frames total) for text recognition. A visual comparison covered each opening, two camera positions and each ending.
+
+For the widescreen release, samples at each whole second of the factory prologue were compared with the studio master at the upper and lower frame edges. For the season montage, frames at 2, 8 and 14 seconds into each scene were compared with the corresponding wide episode. The prologue contains 480 frames at 30 fps. The montage contains 2,946 frames at 24 fps.

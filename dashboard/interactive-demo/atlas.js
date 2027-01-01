@@ -64,11 +64,11 @@ departments.forEach(from => {
   });
 });
 function showStory(story) {
-  mark(byId('stories'),stories.indexOf(story)); text('episode',story.number + (story.id === 'factory' ? ' · 6 seconds' : ' · 16 seconds')); text('story-title',story.title); text('synopsis',story.description);
+  mark(byId('stories'),stories.indexOf(story)); text('episode',story.number + ' · 16 seconds'); text('story-title',story.title); text('synopsis',story.description);
   const image = asset + 'scenes/' + story.id + '.jpg?v=full-art';
   byId('story-link').href = image;
   const video=byId('film'); video.pause(); video.poster=image;
-  video.src='../../animation/previews/'+story.id+'.mp4?v=full-episodes'; video.setAttribute('aria-label',story.title);
+  video.src='../../animation/previews/'+story.id+'.mp4?v='+(story.id === 'factory' ? 'studio-wide' : 'full-episodes'); video.setAttribute('aria-label',story.title);
   video.defaultPlaybackRate=Number(byId('speed').value); video.playbackRate=video.defaultPlaybackRate;
 }
 byId('speed').onchange = e => { byId('film').defaultPlaybackRate=byId('film').playbackRate=Number(e.target.value); };

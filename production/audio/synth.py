@@ -192,8 +192,7 @@ def render(output):
     season=np.zeros((round(122.75*RATE),2))
     for index,name in enumerate(SCORES):
         audio=render_scene(name)
-        individual = audio if index else audio[2*RATE:8*RATE]*envelope(clock(6),.04,.10)[:,None]
-        save(output/(name+'.wav'),individual)
+        save(output/(name+'.wav'),audio)
         if index:
             start=round((index-1)*(DURATION-OVERLAP)*RATE)
             ramp=np.linspace(0,1,round(OVERLAP*RATE))[:,None]

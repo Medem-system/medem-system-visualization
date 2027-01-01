@@ -1,13 +1,13 @@
 # Soundtrack validation
 
-Each individual episode pairs its complete studio picture with the approved 16-second synthesized score. The factory prologue and the season montage retain their previously released encodes. Every MP4 decoded with one video stream and one stereo audio stream. Encoded audio was compared with a fresh AAC encode of each corresponding 48 kHz WAV.
+Each individual episode pairs its complete studio picture with the approved 16-second synthesized score. The factory prologue uses its complete 16-second score. The widescreen season montage retains its approved 122.75-second mix. Every MP4 decoded with one video stream and one stereo audio stream. Encoded audio was compared with a fresh AAC encode of each corresponding 48 kHz WAV.
 
 | File | Seconds | End difference (ms) | Integrated loudness (LUFS) | True peak (dBTP) |
 |---|---:|---:|---:|---:|
 | cafeteria.mp4 | 16 | 0.0 | -16.9 | -2.4 |
 | codex-audit.mp4 | 16 | 0.0 | -16.0 | -3.7 |
 | december-review.mp4 | 16 | 0.0 | -17.0 | -3.1 |
-| factory.mp4 | 6 | 0.0 | -15.7 | -3.7 |
+| factory.mp4 | 16 | 0.0 | -15.8 | -2.2 |
 | new-year-party.mp4 | 16 | 0.0 | -16.3 | -2.4 |
 | night-shift.mp4 | 16 | 0.0 | -15.9 | -3.4 |
 | release-day.mp4 | 16 | 0.0 | -16.5 | -2.4 |

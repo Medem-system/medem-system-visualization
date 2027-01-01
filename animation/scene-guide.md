@@ -1,6 +1,6 @@
 # The Robot Chronicles · A guide for silent viewing
 
-The time marks below identify the start of each transition in the complete film. The factory prologue has its own six-second preview.
+The time marks below identify the start of each transition in the complete film. The factory prologue runs separately for 16 seconds.
 
 | Start | Scene | What happens |
 |---|---|---|

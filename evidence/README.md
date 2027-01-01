@@ -31,7 +31,7 @@ All ten soundtracks were compared with an independent encode of the new syntheti
 
 ## Full-episode release
 
-The eight individual episodes preserve the full 16-second studio timeline at 1920 × 1080 and 24 fps. Each has 384 frames and a complete approved synthesized soundtrack. The scene selector opens on Night Shift and retains the factory as a separate six-second prologue. [Per-file timing and levels](audio-validation.md) · [Picture review](media-review.md)
+The eight individual episodes preserve the full 16-second studio timeline at 1920 × 1080 and 24 fps. Each has 384 frames and a complete approved synthesized soundtrack. The scene selector opens on Night Shift and retains the factory as a separate 16-second widescreen prologue. [Per-file timing and levels](audio-validation.md) · [Picture review](media-review.md)
 
 ## Scope and release boundaries
 

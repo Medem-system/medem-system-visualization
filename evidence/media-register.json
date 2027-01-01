@@ -126,17 +126,17 @@
     },
     {
       "file": "animation/previews/factory.mp4",
-      "sha256": "11baaf2b18c5e2efa175962476c10812d12c61e80d79b92146f44254e2501077",
+      "sha256": "b568f431edb71065477752cce641b90326ab95e334e5673334efa9c7281a8e5a",
       "inputs": [
         "factory-art"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "transformation": "Full studio frame and all 480 frames of the separate factory prologue. Reviewed public signs and the complete approved synthesized factory score.",
       "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
-      "rendered_wav_sha256": "b01de9d77c371ca649afa3496efe02928f9b212040470b470018c501a2a3ecaa"
+      "rendered_wav_sha256": "f633eca82dddac617ea67920b6175dbbd3f9a3e56a7f01ed1c953261231bdb7a"
     },
     {
       "file": "animation/previews/new-year-party.mp4",
@@ -210,7 +210,7 @@
     },
     {
       "file": "animation/the-robot-chronicles.mp4",
-      "sha256": "c21fc8fba43ddb94ac4cce0fbd25d2283f33ddd45fe6734f67c9fd836200c262",
+      "sha256": "6191973de387519f1a06f4dc8ea8880b836cd5aee005bd735c2e359507885908",
       "inputs": [
         "storyboard-page-01",
         "storyboard-page-02",
@@ -224,7 +224,7 @@
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "transformation": "Eight reviewed widescreen episodes assembled with 18-frame crossfades at 24 fps and the approved synthesized season mix.",
       "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "87349c41ecf3b706756cf8c14db2940b6a0c9079a9221fbdcfe36d73cb6370cf"
