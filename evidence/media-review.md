@@ -15,3 +15,5 @@ For the eight full episodes the release review sampled every whole second and th
 For the widescreen release, samples at each whole second of the factory prologue were compared with the studio master at the upper and lower frame edges. For the season montage, frames at 2, 8 and 14 seconds into each scene were compared with the corresponding wide episode. The prologue contains 480 frames at 30 fps. The montage contains 2,946 frames at 24 fps.
 
 The factory prologue and its poster use ten names from the public character catalogue inside the original illustrated network badges. The poster is the opening video frame. The decorative links and animated lighting come from the studio picture. The approved audio stream was copied and its SHA-256 digest matched before and after the picture edit.
+
+Both factory side panels and the chart use the original studio artwork throughout the 480-frame prologue. A frame-by-frame comparison checked both side panels against the studio master. The network retains its public crew names. The poster uses the opening frame, and the compressed soundtrack matches the previous public version.

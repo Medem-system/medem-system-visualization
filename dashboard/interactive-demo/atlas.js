@@ -66,10 +66,10 @@ departments.forEach(from => {
 function showStory(story) {
   mark(byId('stories'),stories.indexOf(story)); text('episode',story.number + ' · 16 seconds'); text('story-title',story.title); text('synopsis',story.description);
   const isFactory = story.id === 'factory';
-  const image = asset + 'scenes/' + story.id + '.jpg?v=' + (isFactory ? 'crew-panel' : 'full-art');
+  const image = asset + 'scenes/' + story.id + '.jpg?v=' + (isFactory ? 'factory-original-panels' : 'full-art');
   byId('story-link').href = image;
   const video=byId('film'); video.pause(); video.poster=image;
-  video.src='../../animation/previews/'+story.id+'.mp4?v='+(isFactory ? 'crew-panel' : 'full-episodes'); video.setAttribute('aria-label',story.title);
+  video.src='../../animation/previews/'+story.id+'.mp4?v='+(isFactory ? 'factory-original-panels' : 'full-episodes'); video.setAttribute('aria-label',story.title);
   video.defaultPlaybackRate=Number(byId('speed').value); video.playbackRate=video.defaultPlaybackRate;
 }
 byId('speed').onchange = e => { byId('film').defaultPlaybackRate=byId('film').playbackRate=Number(e.target.value); };

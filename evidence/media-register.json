@@ -126,14 +126,14 @@
     },
     {
       "file": "animation/previews/factory.mp4",
-      "sha256": "bf9fce90080bd1618758754510915332599e69aca514e98a27a3300be87333a7",
+      "sha256": "bf5ebc2fe9ed01c04ffa1deddadcd3bc46a6e9b5a98c35913cffa0c36342a1c1",
       "inputs": [
         "factory-art"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Full 16-second studio picture with the approved synthesized soundtrack. Ten catalogue names appear in the original network badges. The artwork retains the connectors, icons and lighting.",
+      "transformation": "Full studio picture, 16 seconds, with the approved synthesized soundtrack. Original illustrated status panel, event feed and chart. The network badges retain their public crew labels.",
       "tools": "Studio picture pipeline, Python, Pillow, NumPy, SciPy, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "f633eca82dddac617ea67920b6175dbbd3f9a3e56a7f01ed1c953261231bdb7a"
@@ -1011,14 +1011,14 @@
     },
     {
       "file": "assets/scenes/factory.jpg",
-      "sha256": "7b1633a733071a8a91d3f4f820a2c7e02b56e60d8bcc0d5a338049daacd89a05",
+      "sha256": "40f97ea6fb1be8c7a5068ba75ef9a35c1b8f133ec9b0892e604ceb6f9fc32499",
       "inputs": [
         "factory-art"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Opening frame of the reviewed widescreen factory prologue. Ten catalogue names appear in the original network badges. The artwork retains the connectors, icons and lighting.",
+      "transformation": "Opening frame of the reviewed factory prologue. Original illustrated status panel, event feed and chart. The network badges retain their public crew labels.",
       "tools": "Studio picture pipeline, Python, Pillow, NumPy, SciPy, FFmpeg"
     },
     {
