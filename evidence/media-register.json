@@ -84,45 +84,45 @@
   "files": [
     {
       "file": "animation/previews/cafeteria.mp4",
-      "sha256": "4a847bb945036be9c0be4f0d1494bd97f30e834c2e30e27881c6b54a69d9aeb4",
+      "sha256": "42b9723dd6674a8afd0f16da702045ba3f2bc95a803fb89f2acbf9e4ec9d2b2f",
       "inputs": [
         "storyboard-page-08"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
       "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
-      "rendered_wav_sha256": "2cdc4f7e058025303eae7d23c9b0c05c648f3ea0dffcbc8f95aa3db5869344c6"
+      "rendered_wav_sha256": "42667cd98c5a8ba228aa411be19d6a96da97404fa19f8850bc1460a11cf25da1"
     },
     {
       "file": "animation/previews/codex-audit.mp4",
-      "sha256": "ebf497a48523ef58031c80eae5491882eb489c0496c52f3d4c217b5ed8dca29d",
+      "sha256": "3bd4bcb573dd06ea25fedbbed8e4f6f7d9dddb0ce9261511c4ccd46e018d7ff2",
       "inputs": [
         "storyboard-page-05"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
       "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
-      "rendered_wav_sha256": "7e9b789cd779bc913f5c7c4ebba6f37e5a413092a8a7832b297a0b686e3ac1b9"
+      "rendered_wav_sha256": "bc52f065efdb99e9d93a6c736e4ff7c596f3edab2e8c5865a1a27ca988533941"
     },
     {
       "file": "animation/previews/december-review.mp4",
-      "sha256": "245f32f6461dc5d80b5ea7d57fc7dc1a927b7819d9cf4137e0f20596d92d7a9c",
+      "sha256": "9abb77102529b1c75e6562729d1ddcd272b2d366ca8d6af1ec119c8de03735e2",
       "inputs": [
         "storyboard-page-03"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
       "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
-      "rendered_wav_sha256": "351c3e5979d6a6abc73e6cabedb6ba2e268243342b3c8db1fba29793eb7f8451"
+      "rendered_wav_sha256": "b9fca8f812d00cc85733b5045f2f275910dab51a6d4d55464120f174b2afda38"
     },
     {
       "file": "animation/previews/factory.mp4",
@@ -140,73 +140,73 @@
     },
     {
       "file": "animation/previews/new-year-party.mp4",
-      "sha256": "eb786dc0316b19e7806e2c749cfbe08e3002c3f8e40064a2c09291d3f55e95e6",
+      "sha256": "7ca8a0543c0123f2513d51f4702e42b056a5fd60501047d7917d1b31c27191df",
       "inputs": [
         "storyboard-page-06"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
       "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
-      "rendered_wav_sha256": "8e6f4e26f80902327e8682360fd3e01a638949a35633998080b1bad4f0f290f6"
+      "rendered_wav_sha256": "685fe2afeb5760f0a3de623841e175f79c3154ba964ea19d61d43fb07b96b2b5"
     },
     {
       "file": "animation/previews/night-shift.mp4",
-      "sha256": "02907afa3eb216e41b8186b0959a19e179736de8898b65a6073d7921cc23474d",
+      "sha256": "329ee77f953981d3f27aeab2866a47572a8137e972511ecde258bff5cd047ff4",
       "inputs": [
         "storyboard-page-01"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
       "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
-      "rendered_wav_sha256": "614b151586c51b11cae43da3595d1e3129882f77e9e5b5933161d21dad6ec62e"
+      "rendered_wav_sha256": "474c419f4230f7842260aa8e68e915ceee607c36e452f6f44c2e610439beeea0"
     },
     {
       "file": "animation/previews/release-day.mp4",
-      "sha256": "d5e465bca117e74fd4c9339eb8fb7d4d62b4c727776f540e6c07d8941c10cea1",
+      "sha256": "ad7cd3999b11be5901463dd67aeb6158ef76aea62392479db13165f1c68ecab2",
       "inputs": [
         "storyboard-page-07"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
       "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
-      "rendered_wav_sha256": "177cd846238cee84580afa9b52156b4adebb1cb0a8761438dc3fd23287b53c48"
+      "rendered_wav_sha256": "16f6bca447ed61e9990593bf0f65cbe82957bdc05baae4dc707bb9ba49b4419c"
     },
     {
       "file": "animation/previews/research-lab.mp4",
-      "sha256": "83a9534df97a658f007a563cb1e07c429b2bb890fd8deffde22738dc3df9a099",
+      "sha256": "f62fa56ee3e572c9b2d4ad45cbf39cd62128ef882afed4ca47d8d5064c9f883f",
       "inputs": [
         "storyboard-page-04"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
       "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
-      "rendered_wav_sha256": "1a5345fc27ffa479da72071b5fc41fe3156d307dab607a904136771792e02617"
+      "rendered_wav_sha256": "9fc7c6a4b9b292fb7967e0a09d91955df8600e9650c650276e15b291ae4416a4"
     },
     {
       "file": "animation/previews/riskguard-office.mp4",
-      "sha256": "16f17ac2630fe1fcd3518737f726e60ed838a09d71b0b60e7fd9c6fabc6e427e",
+      "sha256": "1ad2452f3baafad8a23e02f52ee5b0cbd63b5c60d096d3196e3f3d31cf775817",
       "inputs": [
         "storyboard-page-02"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Approved character-region picture stream copied intact. All audio synthesized and encoded anew.",
+      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
       "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
-      "rendered_wav_sha256": "2e329b13f8570e22116795b1fb82a8ce8598d6270da3fa29c218eb9511ba853f"
+      "rendered_wav_sha256": "3800c029833e27d3317cf668a2b4740551eb6c8c64fa337557fbb9093bf63b2f"
     },
     {
       "file": "animation/the-robot-chronicles.mp4",

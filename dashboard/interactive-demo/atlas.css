@@ -12,5 +12,5 @@ dialog{max-height:88vh;overflow:auto;width:min(510px,94vw)}dialog img{height:aut
 .heroart figcaption{padding:4px 0}
 .team-sheet{max-width:1000px}
 .screen{min-width:0}
-#excerpt summary{cursor:pointer;color:#edce9d}
+.screen video{aspect-ratio:16/9;object-fit:contain}
 @media(max-width:680px){.stories{min-width:0}.screen{padding:12px}.crew{grid-template-columns:repeat(2,minmax(0,1fr))}}

@@ -14,7 +14,7 @@
 
 The scope date belongs to the source atlas. The register describes recorded architecture and service registration. An endpoint check establishes referential consistency. It does not measure runtime availability.
 
-## Final acceptance checks · 1 January 2027
+## Baseline acceptance checks · 1 January 2027
 
 Chrome 159.0.8154.113 ran the same walkthrough over an anonymous local static server at the planned project URL prefix (1280 and 390 CSS pixels), then directly from disk (390 pixels). The server supported byte ranges for video seeking. No backend was involved.
 
@@ -28,6 +28,10 @@ Chrome 159.0.8154.113 ran the same walkthrough over an anonymous local static se
 | Network and layout | No MP4 request on initial load. No external resource requests, browser errors or page-wide horizontal overflow. The matrix scrolls within its own region. |
 
 All ten soundtracks were compared with an independent encode of the new synthetic mix. The picture payload remained identical to the accepted portfolio release in all ten files. [Per-file timing, loudness and peaks](audio-validation.md).
+
+## Full-episode release
+
+The eight individual episodes preserve the full 16-second studio timeline at 1920 × 1080 and 24 fps. Each has 384 frames and a complete approved synthesized soundtrack. The scene selector opens on Night Shift and retains the factory as a separate six-second prologue. [Per-file timing and levels](audio-validation.md) · [Picture review](media-review.md)
 
 ## Scope and release boundaries
 

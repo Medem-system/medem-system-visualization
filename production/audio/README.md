@@ -25,4 +25,4 @@ python3 production/audio/verify.py build/wavs
 python3 production/audio/mux.py animation build/wavs build/animation
 ```
 
-The mux selects only video stream zero from the supplied picture and audio stream zero from the newly rendered WAV. The example writes a separate output directory. PCM is 48 kHz stereo. The episode transitions and preview trims follow the 24 fps picture. See the [per-file audio validation](../../evidence/audio-validation.md).
+The mux selects only video stream zero from the supplied picture and audio stream zero from the newly rendered WAV. The example writes a separate output directory. PCM is 48 kHz stereo. Each individual episode uses its complete 16-second scene score. Only the factory prologue uses seconds 2–8. The season montage uses 0.75-second overlaps. See the [per-file audio validation](../../evidence/audio-validation.md).

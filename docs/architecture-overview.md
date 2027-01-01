@@ -5,7 +5,7 @@
 | Who owns a responsibility? | Component passports and cast index | 50 individual passports with source type, inputs, work, outputs and authority in seven departments |
 | Can work pass from one group to another? | 98 directed link records | Seven-by-seven presence matrix with 28 occupied cells |
 | What did the system register on the audit date? | Service inventory | Published count of 21 registered services on 1 January 2027 |
-| How can a reader remember the roles? | Studio artwork, storyboards and film | Nine illustrated scenes with six-second previews and the full eight-episode film |
+| How can a reader remember the roles? | Studio artwork, storyboards and film | Eight full widescreen episodes, a factory prologue and the season montage |
 
 ## Offline delivery
 
