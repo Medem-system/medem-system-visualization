@@ -91,22 +91,22 @@
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
-      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "transformation": "Original studio video stream paired with the previously approved synthesized soundtrack. Both compressed streams were verified by SHA-256.",
+      "tools": "Studio picture pipeline, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "42667cd98c5a8ba228aa411be19d6a96da97404fa19f8850bc1460a11cf25da1"
     },
     {
       "file": "animation/previews/codex-audit.mp4",
-      "sha256": "3bd4bcb573dd06ea25fedbbed8e4f6f7d9dddb0ce9261511c4ccd46e018d7ff2",
+      "sha256": "44ce8fa9b7de4fe80d6ae08d4a3e40d0087909c46eaa1aa3167b443e1c4fc1ec",
       "inputs": [
         "storyboard-page-05"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
-      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "transformation": "Original studio video stream paired with the previously approved synthesized soundtrack. Both compressed streams were verified by SHA-256.",
+      "tools": "Studio picture pipeline, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "bc52f065efdb99e9d93a6c736e4ff7c596f3edab2e8c5865a1a27ca988533941"
     },
@@ -119,98 +119,98 @@
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
-      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "transformation": "Original studio video stream paired with the previously approved synthesized soundtrack. Both compressed streams were verified by SHA-256.",
+      "tools": "Studio picture pipeline, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "b9fca8f812d00cc85733b5045f2f275910dab51a6d4d55464120f174b2afda38"
     },
     {
       "file": "animation/previews/factory.mp4",
-      "sha256": "bf5ebc2fe9ed01c04ffa1deddadcd3bc46a6e9b5a98c35913cffa0c36342a1c1",
+      "sha256": "44afb7780c163d14b4c7c6f33e1174a69f2d70eb1de16ba29a460e577c4da624",
       "inputs": [
         "factory-art"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Full studio picture, 16 seconds, with the approved synthesized soundtrack. Original illustrated status panel, event feed and chart. The network badges retain their public crew labels.",
-      "tools": "Studio picture pipeline, Python, Pillow, NumPy, SciPy, FFmpeg",
+      "transformation": "Original studio video stream paired with the previously approved synthesized soundtrack. Both compressed streams were verified by SHA-256.",
+      "tools": "Studio picture pipeline, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "f633eca82dddac617ea67920b6175dbbd3f9a3e56a7f01ed1c953261231bdb7a"
     },
     {
       "file": "animation/previews/new-year-party.mp4",
-      "sha256": "7ca8a0543c0123f2513d51f4702e42b056a5fd60501047d7917d1b31c27191df",
+      "sha256": "0dd4f360e6dbca991f0ebca720827f79d3ecc20790d26bcf0a7f2f23665e0171",
       "inputs": [
         "storyboard-page-06"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
-      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "transformation": "Original studio video stream paired with the previously approved synthesized soundtrack. Both compressed streams were verified by SHA-256.",
+      "tools": "Studio picture pipeline, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "685fe2afeb5760f0a3de623841e175f79c3154ba964ea19d61d43fb07b96b2b5"
     },
     {
       "file": "animation/previews/night-shift.mp4",
-      "sha256": "329ee77f953981d3f27aeab2866a47572a8137e972511ecde258bff5cd047ff4",
+      "sha256": "628573a0d35f17e78a9d459446185af2b7cc9b9d9d8a11f5db0ecbd2872d8bfa",
       "inputs": [
         "storyboard-page-01"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
-      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "transformation": "Original studio video stream paired with the previously approved synthesized soundtrack. Both compressed streams were verified by SHA-256.",
+      "tools": "Studio picture pipeline, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "474c419f4230f7842260aa8e68e915ceee607c36e452f6f44c2e610439beeea0"
     },
     {
       "file": "animation/previews/release-day.mp4",
-      "sha256": "ad7cd3999b11be5901463dd67aeb6158ef76aea62392479db13165f1c68ecab2",
+      "sha256": "57857ff2dc80c9459c38bf397863727fc94a0f0bd8f6afa72cf96905ccfc6794",
       "inputs": [
         "storyboard-page-07"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
-      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "transformation": "Original studio video stream paired with the previously approved synthesized soundtrack. Both compressed streams were verified by SHA-256.",
+      "tools": "Studio picture pipeline, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "16f6bca447ed61e9990593bf0f65cbe82957bdc05baae4dc707bb9ba49b4419c"
     },
     {
       "file": "animation/previews/research-lab.mp4",
-      "sha256": "f62fa56ee3e572c9b2d4ad45cbf39cd62128ef882afed4ca47d8d5064c9f883f",
+      "sha256": "2cf6150cc803ccadb48e1281c9d48ced294ba340b290334fed87f77a0c9f7037",
       "inputs": [
         "storyboard-page-04"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
-      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "transformation": "Original studio video stream paired with the previously approved synthesized soundtrack. Both compressed streams were verified by SHA-256.",
+      "tools": "Studio picture pipeline, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "9fc7c6a4b9b292fb7967e0a09d91955df8600e9650c650276e15b291ae4416a4"
     },
     {
       "file": "animation/previews/riskguard-office.mp4",
-      "sha256": "1ad2452f3baafad8a23e02f52ee5b0cbd63b5c60d096d3196e3f3d31cf775817",
+      "sha256": "f9c82d50ba81e79ceba1d09b28fdaca06ab900d437c641c590132d94673353b8",
       "inputs": [
         "storyboard-page-02"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Complete 16-second studio picture, preserving its original wide framing, motion and timing. Public signage applied where needed. The complete approved synthesized scene mix supplies the audio.",
-      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "transformation": "Original studio video stream paired with the previously approved synthesized soundtrack. Both compressed streams were verified by SHA-256.",
+      "tools": "Studio picture pipeline, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "3800c029833e27d3317cf668a2b4740551eb6c8c64fa337557fbb9093bf63b2f"
     },
     {
       "file": "animation/the-robot-chronicles.mp4",
-      "sha256": "6191973de387519f1a06f4dc8ea8880b836cd5aee005bd735c2e359507885908",
+      "sha256": "396cd57a7a5d5dc9283c5c753dec289c5d0965c943fff24541a38cd3ad23ecf8",
       "inputs": [
         "storyboard-page-01",
         "storyboard-page-02",
@@ -224,8 +224,8 @@
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Eight reviewed widescreen episodes assembled with 18-frame crossfades at 24 fps and the approved synthesized season mix.",
-      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "transformation": "Original studio video stream paired with the previously approved synthesized soundtrack. Both compressed streams were verified by SHA-256.",
+      "tools": "Studio picture pipeline, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "87349c41ecf3b706756cf8c14db2940b6a0c9079a9221fbdcfe36d73cb6370cf"
     },
@@ -975,111 +975,111 @@
     },
     {
       "file": "assets/scenes/cafeteria.jpg",
-      "sha256": "fd5857a5df495dc17096adfd1336e79fd8326d1c40fa96b938474eb74e0c8778",
+      "sha256": "5c5b85e082e1cb0df668a872f893e6f314447ea1902d27b97849bb2c614f9123",
       "inputs": [
         "storyboard-page-08"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
-      "tools": "Pillow"
+      "transformation": "Original studio illustration. Decoded pixels match the source, including the illustrated console panels and signs.",
+      "tools": "Studio artwork, JPEG metadata stripping"
     },
     {
       "file": "assets/scenes/codex-audit.jpg",
-      "sha256": "e99f456f463d516f9484110d9792715bbbcdaeb1fedbbef2d04326ebd371b961",
+      "sha256": "c9a1c9dc2b3bb7f3ba362b202022df697c1ffb262b9c9bc91afb0ff2180849dd",
       "inputs": [
         "storyboard-page-05"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
-      "tools": "Pillow"
+      "transformation": "Original studio illustration. Decoded pixels match the source, including the illustrated console panels and signs.",
+      "tools": "Studio artwork, JPEG metadata stripping"
     },
     {
       "file": "assets/scenes/december-review.jpg",
-      "sha256": "b4361fe88144545f3e25c392b69c0ecf60b98cf43195c8cd04246ea0c4d01fdd",
+      "sha256": "cafbce9bdc4ef3fc0d119ab8a7adab5232e6d139b9979dab700a37b25d9e5acb",
       "inputs": [
         "storyboard-page-03"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
-      "tools": "Pillow"
+      "transformation": "Original studio illustration. Decoded pixels match the source, including the illustrated console panels and signs.",
+      "tools": "Studio artwork, JPEG metadata stripping"
     },
     {
       "file": "assets/scenes/factory.jpg",
-      "sha256": "40f97ea6fb1be8c7a5068ba75ef9a35c1b8f133ec9b0892e604ceb6f9fc32499",
+      "sha256": "43d345189b97d36bf9b8940e2ef4c0569c232e33ce9400fd52a16573f1739c02",
       "inputs": [
         "factory-art"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Opening frame of the reviewed factory prologue. Original illustrated status panel, event feed and chart. The network badges retain their public crew labels.",
-      "tools": "Studio picture pipeline, Python, Pillow, NumPy, SciPy, FFmpeg"
+      "transformation": "Original studio illustration. Decoded pixels match the source, including the illustrated console panels and signs.",
+      "tools": "Studio artwork, JPEG metadata stripping"
     },
     {
       "file": "assets/scenes/new-year-party.jpg",
-      "sha256": "cf3badea03d52c8f42275d3fba6ed30057ccdb609b330667240618016491691b",
+      "sha256": "0b96b840cc5e829f22d46ddf5ffdbaae13dce61ce14f2e97e80be49eb2840b43",
       "inputs": [
         "storyboard-page-06"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
-      "tools": "Pillow"
+      "transformation": "Original studio illustration. Decoded pixels match the source, including the illustrated console panels and signs.",
+      "tools": "Studio artwork, JPEG metadata stripping"
     },
     {
       "file": "assets/scenes/night-shift.jpg",
-      "sha256": "232919253a1da35ce9b64e2115397764ad0b3a8fc5b33e858c39b596c203a18e",
+      "sha256": "4772622ad22f367139f11f2f8e9e7f829516b341d674467e90787b7ad77dc824",
       "inputs": [
         "storyboard-page-01"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
-      "tools": "Pillow"
+      "transformation": "Original studio illustration. Decoded pixels match the source, including the illustrated console panels and signs.",
+      "tools": "Studio artwork, JPEG metadata stripping"
     },
     {
       "file": "assets/scenes/release-day.jpg",
-      "sha256": "74986122af12ac0bef7596659cde341cb47c777aa45d8e0303f7644197b63430",
+      "sha256": "c2110c5146b0f55368871171a78a54c3670a5d5cf7304638e34e42bec1534849",
       "inputs": [
         "storyboard-page-07"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
-      "tools": "Pillow"
+      "transformation": "Original studio illustration. Decoded pixels match the source, including the illustrated console panels and signs.",
+      "tools": "Studio artwork, JPEG metadata stripping"
     },
     {
       "file": "assets/scenes/research-lab.jpg",
-      "sha256": "a5b449fc4b934f612c3f090837d124ff5c1c8a9f551026281f70b8a5b80ff854",
+      "sha256": "46bcb28203306b92def5d665efb346ad66f5a7f828f062d631e6920e988f2b98",
       "inputs": [
         "storyboard-page-04"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
-      "tools": "Pillow"
+      "transformation": "Original studio illustration. Decoded pixels match the source, including the illustrated console panels and signs.",
+      "tools": "Studio artwork, JPEG metadata stripping"
     },
     {
       "file": "assets/scenes/riskguard-office.jpg",
-      "sha256": "d2ef53b0bb9d1879f479c7abb52a5c2e107765e1529fa42ea888efaf826b25d6",
+      "sha256": "669f19adfaef1df81e2430d900852ce3a6166592e05db0c27373c5b77ca007f2",
       "inputs": [
         "storyboard-page-02"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
-      "tools": "Pillow"
+      "transformation": "Original studio illustration. Decoded pixels match the source, including the illustrated console panels and signs.",
+      "tools": "Studio artwork, JPEG metadata stripping"
     },
     {
       "file": "presentation/visualization-brief.pdf",

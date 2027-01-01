@@ -1,5 +1,11 @@
 # Picture and sound review
 
+## Original studio picture release
+
+All eight episodes, the factory prologue and the complete season use their original studio video streams. SHA-256 comparisons of the compressed picture streams cover every frame. Each compressed audio stream matches the previous approved synthetic mix. The nine full-size poster illustrations were compared pixel by pixel with their studio sources after removing ancillary metadata. The player and illustration links share the same poster URL.
+
+## Earlier portfolio editions
+
 The earlier portfolio montage used crops of the studio artwork. The baseline review sampled the full feature at two frames per second (246 images) and visually inspected five positions per episode alongside the recognized text. The crop excludes a legible operational parameter found in an earlier release-day frame. The figures remaining on workshop signs are fictional. This sampling establishes the scope of the picture review.
 
 For the earlier six-second preview edition each of the ten compressed video streams was compared with its accepted predecessor. Every stream matched, including the separate factory prologue. The replacement mux discarded source chapters, source metadata and all original audio streams. It paired the retained picture with a new stereo AAC track. File-specific derivations and redistribution decisions appear in the [media register](media-register.json) and [rights review](../MEDIA_RIGHTS.md).
