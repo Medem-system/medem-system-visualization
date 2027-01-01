@@ -126,15 +126,15 @@
     },
     {
       "file": "animation/previews/factory.mp4",
-      "sha256": "b568f431edb71065477752cce641b90326ab95e334e5673334efa9c7281a8e5a",
+      "sha256": "bf9fce90080bd1618758754510915332599e69aca514e98a27a3300be87333a7",
       "inputs": [
         "factory-art"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Full studio frame and all 480 frames of the separate factory prologue. Reviewed public signs and the complete approved synthesized factory score.",
-      "tools": "Studio picture pipeline, Python, NumPy, FFmpeg",
+      "transformation": "Full 16-second studio picture with the approved synthesized soundtrack. Ten catalogue names appear in the original network badges. The artwork retains the connectors, icons and lighting.",
+      "tools": "Studio picture pipeline, Python, Pillow, NumPy, SciPy, FFmpeg",
       "audio_status": "Original deterministic synthesis; no samples, speech voices or inherited audio.",
       "rendered_wav_sha256": "f633eca82dddac617ea67920b6175dbbd3f9a3e56a7f01ed1c953261231bdb7a"
     },
@@ -1011,15 +1011,15 @@
     },
     {
       "file": "assets/scenes/factory.jpg",
-      "sha256": "cf7777438b3396914a136494869974b7a53f924e4a7d5f8cf28900d7c7c35b82",
+      "sha256": "7b1633a733071a8a91d3f4f820a2c7e02b56e60d8bcc0d5a338049daacd89a05",
       "inputs": [
         "factory-art"
       ],
       "third_party": "The owner confirms permission to publish the visual references used.",
       "status": "Authorized by the owner for public portfolio display.",
       "terms": "See MEDIA_RIGHTS.md; no downstream reuse licence granted.",
-      "transformation": "Full composition, with public signage where needed; flattened JPEG with no source metadata.",
-      "tools": "Pillow"
+      "transformation": "Opening frame of the reviewed widescreen factory prologue. Ten catalogue names appear in the original network badges. The artwork retains the connectors, icons and lighting.",
+      "tools": "Studio picture pipeline, Python, Pillow, NumPy, SciPy, FFmpeg"
     },
     {
       "file": "assets/scenes/new-year-party.jpg",
